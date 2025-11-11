@@ -1,0 +1,8 @@
+Title: Ms.
+Full Name: Iffath Zuha
+USN: 1WT24CS010
+Semester: Third
+Section: A
+Branch: Computer Science
+Year of Admission: 2024
+College Name: GITW
