@@ -7,5 +7,4 @@ Subject Name: Project Management with GIT
 Subject Code: BCS358C
 Academic Year: 2025-26
 Mobile No: 9876543210
-Email ID: iffathzuha03@gmail.com
 
