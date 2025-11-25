@@ -3,6 +3,15 @@ Full Name: Iffath Zuha
 USN: 1WT24CS010
 Semester: Third
 Section: A
+<<<<<<< HEAD
 Branch: Computer Science
 Year of Admission: 2024
 College Name: Ghousia Institute of Technology for Women
+=======
+Branch: Computer Science Engineering
+Year of Admission: 2024
+College Name: Ghousia Institute of Technology for Women
+SSLC: S.T. Teresa's Girls Higher Primary School
+PUC: Al-Ameen Pre-University
+Degree: 2nd year B.E in CSE
+>>>>>>> feature-branch
